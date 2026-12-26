@@ -1,0 +1,13 @@
+CPU:     AMD EPYC 7302 16-Core Processor
+System:  Linux x86_64
+Python:  3.12.3
+OpenSSL: OpenSSL 3.0.13 30 Jan 2024
+OPENSSL_ia32cap=:~0x20000000
+MiB/s, best of 5 runs of 1 s
+
+| Hash | 64 B | 1 KiB | 1 MiB |
+|---|---:|---:|---:|
+| md5 | 81 | 333 | 605 |
+| sha1 | 85 | 539 | 791 |
+| sha256 | 67 | 314 | 407 |
+| sha512 | 67 | 398 | 634 |

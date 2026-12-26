@@ -1,0 +1,12 @@
+CPU:     AMD EPYC 7302 16-Core Processor
+System:  Linux x86_64
+Python:  3.12.3
+OpenSSL: OpenSSL 3.0.13 30 Jan 2024
+MiB/s, best of 5 runs of 1 s
+
+| Hash | 64 B | 1 KiB | 1 MiB |
+|---|---:|---:|---:|
+| md5 | 82 | 440 | 578 |
+| sha1 | 104 | 858 | 1,591 |
+| sha256 | 106 | 816 | 1,505 |
+| sha512 | 72 | 407 | 629 |

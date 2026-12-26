@@ -1,0 +1,12 @@
+CPU:     Apple M4
+System:  Darwin arm64
+Python:  3.14.4
+OpenSSL: OpenSSL 3.6.1 27 Jan 2026
+MiB/s, best of 5 runs of 1 s
+
+| Hash | 64 B | 1 KiB | 1 MiB |
+|---|---:|---:|---:|
+| md5 | 199 | 732 | 883 |
+| sha1 | 272 | 1,863 | 3,109 |
+| sha256 | 280 | 1,882 | 3,085 |
+| sha512 | 229 | 1,181 | 1,628 |
